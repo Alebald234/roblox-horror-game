@@ -30,7 +30,7 @@ Rojo decide el tipo de script por la extensión:
 
 1. Instala [Git](https://git-scm.com/download/win) y clona el repo en tu carpeta del juego, por ejemplo:
    ```
-   git clone https://github.com/Alebald234/roblox-coop-horror.git D:\JuegoTerror
+   git clone https://github.com/Alebald234/roblox-coop-horror.git D:\Roblox_Game_Terror
    ```
 2. Instala [Rokit](https://github.com/rojo-rbx/rokit) (gestor de herramientas de Roblox). Después, dentro de la carpeta del repo:
    ```
@@ -58,7 +58,7 @@ Importante: edita los scripts **en los archivos del repo**, no dentro de Studio.
 
 ### Con Claude editando Studio
 
-El flujo previsto es una sesión de Claude Code en tu PC trabajando en esta misma carpeta (el clon del repo, p. ej. `D:\JuegoTerror`), con el servidor MCP oficial de Roblox Studio conectado:
+El flujo previsto es una sesión de Claude Code en tu PC trabajando en esta misma carpeta (el clon del repo, p. ej. `D:\Roblox_Game_Terror`), con el servidor MCP oficial de Roblox Studio conectado:
 
 - El **código** lo escribe Claude en los archivos de `src/` y Rojo lo lleva a Studio.
 - Las **piezas de Studio** (paredes, Parts de PuntosNotas, modelos) las puede crear Claude a través del MCP de Studio.
