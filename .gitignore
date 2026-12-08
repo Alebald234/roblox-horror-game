@@ -1,0 +1,18 @@
+# Archivos de lugar de Roblox (el lugar se guarda en Roblox, el código vive aquí)
+*.rbxl
+*.rbxlx
+*.rbxl.lock
+*.rbxlx.lock
+
+# Generados por herramientas
+sourcemap.json
+/build/
+*.rbxm.bak
+
+# Sistema operativo y editores
+.DS_Store
+Thumbs.db
+desktop.ini
+.vscode/*
+!.vscode/extensions.json
+.idea/

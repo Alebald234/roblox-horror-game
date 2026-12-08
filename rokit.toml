@@ -1,0 +1,3 @@
+# Herramientas del proyecto. Instala Rokit y ejecuta `rokit install` en esta carpeta.
+[tools]
+rojo = "rojo-rbx/rojo@7.7.0"
