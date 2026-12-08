@@ -1,5 +1,5 @@
 {
-  "name": "roblox-coop-horror",
+  "name": "roblox-horror-game",
   "globIgnorePaths": ["**/.gitkeep"],
   "tree": {
     "$className": "DataModel",

@@ -4,6 +4,12 @@ De 1 a 4 jugadores (pensado para 2) recorren un laberinto oscuro para encontrar 
 
 Documento de diseño: [Diseño base: juego co-op de terror](https://claude.ai/artifact/NTs9aTBGRS3TyD3zZEaWu7)
 
+## Estado actual
+
+El juego ya está construido hasta el paso 4 en Roblox Studio (lugar `JuegoTerror.rbxl`), editado directamente en Studio con Claude a través del MCP de Studio. Ahora mismo **la fuente de verdad es el lugar de Studio**, y `src/` guarda copias de los scripts.
+
+Hasta que los nombres de `src/` coincidan con la tabla de abajo, **no ejecutes `rojo serve` sobre ese lugar**: Rojo podría crear scripts duplicados o sustituir los que ya funcionan. Antes de usar Rojo, haz una copia del `.rbxl`.
+
 ## Cómo está organizado
 
 El código vive en este repositorio y se sincroniza con Roblox Studio mediante [Rojo](https://rojo.space). Lo que se construye visualmente (laberinto, modelos, interfaz) se hace en Studio y se guarda en el lugar publicado en Roblox.
@@ -28,10 +34,16 @@ Rojo decide el tipo de script por la extensión:
 
 ## Preparar tu PC (una sola vez)
 
-1. Instala [Git](https://git-scm.com/download/win) y clona el repo en tu carpeta del juego, por ejemplo:
+1. Instala [Git](https://git-scm.com/download/win). Si tu carpeta del juego ya existe con archivos (es el caso de `D:\Roblox_Game_Terror`), conéctala al repo sin perder nada:
    ```
-   git clone https://github.com/Alebald234/roblox-coop-horror.git D:\Roblox_Game_Terror
+   cd D:\Roblox_Game_Terror
+   git init -b develop
+   git remote add origin https://github.com/Alebald234/roblox-horror-game.git
+   git fetch origin
+   git reset origin/develop
+   git branch -u origin/develop
    ```
+   `git reset` (sin `--hard`) solo mueve Git a la versión del repo: tus archivos no se tocan y aparecen como cambios pendientes. En un PC nuevo basta con `git clone https://github.com/Alebald234/roblox-horror-game.git`.
 2. Instala [Rokit](https://github.com/rojo-rbx/rokit) (gestor de herramientas de Roblox). Después, dentro de la carpeta del repo:
    ```
    rokit install
